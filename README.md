@@ -94,6 +94,7 @@ The API will be available at `http://127.0.0.1:8080`.
 | `task compose:up` | Start all Docker containers |
 | `task compose:down` | Stop all Docker containers |
 | `task dev` | Start the development server with live reload |
+| `task seed` | Seed the database with sample users, jobs, and enrollments |
 | `task db:cli` | Open the PostgreSQL CLI |
 | `task redis:cli` | Open the Redis CLI |
 

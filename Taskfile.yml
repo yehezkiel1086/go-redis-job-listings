@@ -25,3 +25,7 @@ tasks:
   dev:
     desc: "serve backend api"
     cmd: air
+
+  seed:
+    desc: "seed database with sample data (pass flags after --, e.g. task seed -- -jobs=10000 -reset)"
+    cmd: go run ./cmd/seed {{ .CLI_ARGS }}
